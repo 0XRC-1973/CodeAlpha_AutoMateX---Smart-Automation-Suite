@@ -95,8 +95,7 @@ Ensure **Python 3.10 or higher** is installed on your machine.
 
 ### 2. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/CodeAlpha_TaskAutomation.git
-cd CodeAlpha_TaskAutomation
+git clone https://github.com/0XRC-1973/CodeAlpha_AutoMateX---Smart-Automation-Suite.git
 ```
 
 ### 3. Install Optional Dependency (For Circular Profile Picture Cropping)
